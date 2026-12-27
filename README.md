@@ -3,7 +3,7 @@
 <a href="https://github.com/0xNotwired">
   <picture>
     <source media="(max-width: 660px), (min-width: 768px) and (max-width: 940px)" srcset="./terminal-mobile.svg">
-    <img src="./terminal.svg" alt="Samuel, cyberdefense student in Argentina. I study how systems work, how they fail, and how to defend them. I learn by reading code, building small experiments, and working through the details. Focus: cybersecurity, infrastructure, cloud, data and mathematics. Learning C, Python, Rust, Assembly and Go; SQL and MongoDB; Linux, Kali, Git, GDB and QEMU. Open to exchanging notes at linkedin.com/in/sramos10. Read the source. Trace the execution. Understand the behavior.">
+    <img src="./terminal.svg" alt="Samuel, engineering/cyberdefense student in Argentina. I study how systems work, how they fail, and how to defend them. I learn by reading code, building small experiments, and working through the details. Focus: cybersecurity, infrastructure, cloud, data and mathematics. Learning C, Python, Rust, Assembly and Go; SQL and MongoDB; Linux, Kali, Git, GDB and QEMU. Open to exchanging notes at linkedin.com/in/sramos10. Read the source. Trace the execution. Understand the behavior.">
   </picture>
 </a>
 
